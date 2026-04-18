@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="EHP Goudjil Santé — Établissement Hospitalier Privé à El Bayadh. Urgences, Imagerie médicale, Maternité, Chirurgie, Hémodialyse. Ouvert 24h/24 7j/7.">
+<meta name="keywords" content="clinique, El Bayadh, Goudjil, santé, urgences, IRM, scanner, maternité, chirurgie, hémodialyse">
+<meta property="og:title" content="EHP Goudjil Santé — El Bayadh">
+<meta property="og:description" content="Votre bien-être, notre priorité. Soins médicaux 24h/24 à El Bayadh.">
+<title>EHP Goudjil Santé — El Bayadh, Algérie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ══ VARIABLES ══ */
+:root{
+  --primary:#00695c;
+  --primary-dark:#004d40;
+  --primary-light:#26a69a;
+  --accent:#e65100;
+  --accent-light:#ff8f00;
+  --gold:#d4a843;
+  --navy:#0d2137;
+  --white:#ffffff;
+  --off-white:#f4f7f6;
+  --light:#e8f5e9;
+  --grey:#78909c;
+  --text:#1a2e3b;
+  --shadow:0 8px 40px rgba(0,105,92,0.12);
+  --shadow-sm:0 2px 12px rgba(0,0,0,0.06);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden;}
+::-webkit-scrollbar{width:5px;}
+::-webkit-scrollbar-thumb{background:var(--primary);border-radius:3px;}
+
+/* ══ NAV ══ */
+#navbar{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:rgba(0,77,64,0.97);
+  backdrop-filter:blur(15px);
+  border-bottom:2px solid rgba(212,168,67,0.3);
+  transition:all .3s;
+}
+.nav-inner{max-width:1280px;margin:0 auto;padding:0 2rem;height:72px;display:flex;align-items:center;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:.9rem;cursor:pointer;text-decoration:none;}
+.logo-mark{
+  width:46px;height:46px;border-radius:12px;
+  background:linear-gradient(135deg,var(--gold),#f0c040);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;box-shadow:0 4px 15px rgba(212,168,67,0.4);flex-shrink:0;
+}
+.logo-words .l1{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:900;color:#fff;letter-spacing:.03em;line-height:1.1;}
+.logo-words .l2{font-size:.68rem;color:var(--gold);text-transform:uppercase;letter-spacing:.12em;font-weight:600;}
+.nav-links{display:flex;list-style:none;gap:.2rem;}
+.nav-links a{
+  color:rgba(255,255,255,.78);text-decoration:none;
+  font-size:.86rem;font-weight:600;padding:.45rem .9rem;
+  border-radius:7px;cursor:pointer;transition:all .2s;letter-spacing:.02em;
+}
+.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.1);}
+.nav-rdv{
+  background:linear-gradient(135deg,var(--accent),var(--accent-light))!important;
+  color:#fff!important;padding:.45rem 1.1rem!important;
+  box-shadow:0 4px 15px rgba(230,81,0,.35);
+}
+.nav-rdv:hover{transform:translateY(-1px);box-shadow:0 7px 20px rgba(230,81,0,.5)!important;}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:.4rem;}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:all .3s;}
+.mob-menu{display:none;position:fixed;top:72px;left:0;right:0;background:var(--primary-dark);z-index:999;padding:.8rem;border-bottom:1px solid rgba(255,255,255,.1);}
+.mob-menu.open{display:block;}
+.mob-menu a{display:block;padding:.75rem 1rem;color:rgba(255,255,255,.82);font-size:.9rem;font-weight:600;border-radius:7px;cursor:pointer;transition:all .2s;text-decoration:none;}
+.mob-menu a:hover{background:rgba(255,255,255,.08);color:#fff;}
+
+/* ══ PAGES ══ */
+.page{display:none;}
+.page.active{display:block;}
+
+/* ══ URGENCE TICKER ══ */
+.ticker{
+  background:linear-gradient(90deg,#b71c1c,#c62828,#b71c1c);
+  padding:.55rem 0;overflow:hidden;
+}
+.ticker-inner{
+  display:flex;align-items:center;gap:3rem;
+  animation:ticker 30s linear infinite;width:max-content;
+}
+@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.ticker-item{
+  display:flex;align-items:center;gap:.5rem;
+  color:#fff;font-size:.82rem;font-weight:700;white-space:nowrap;
+}
+.ticker-item a{color:#ffcdd2;text-decoration:none;font-weight:800;}
+
+/* ══ HERO ══ */
+.hero{
+  min-height:100vh;position:relative;overflow:hidden;
+  background:var(--navy);display:flex;align-items:center;
+}
+.hero-bg-img{
+  position:absolute;inset:0;
+  background:url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1600&q=80') center/cover no-repeat;
+  opacity:.18;
+}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(120deg,rgba(0,77,64,.97) 0%,rgba(13,33,55,.92) 60%,rgba(0,77,64,.75) 100%);
+}
+.hero-decor{
+  position:absolute;right:-100px;top:50%;transform:translateY(-50%);
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(ellipse,rgba(38,166,154,.15),transparent 70%);
+}
+.hero-content{
+  max-width:1280px;margin:0 auto;padding:0 2rem;
+  position:relative;z-index:2;padding-top:72px;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center;min-height:100vh;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(212,168,67,.15);border:1px solid rgba(212,168,67,.35);
+  color:var(--gold);padding:.38rem 1rem;border-radius:20px;
+  font-size:.73rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;
+  margin-bottom:1.4rem;
+}
+.hero-badge-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:blink 2s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:.3;}}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.6rem,5.5vw,4.4rem);
+  font-weight:900;color:#fff;line-height:1.08;margin-bottom:1rem;
+}
+.hero h1 .hl{color:var(--gold);}
+.hero-sub{
+  color:rgba(255,255,255,.68);font-size:1.05rem;
+  line-height:1.85;margin-bottom:2rem;font-weight:400;max-width:520px;
+}
+.hero-phones{
+  display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem;
+}
+.phone-chip{
+  display:flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.15);
+  color:#fff;padding:.5rem 1rem;border-radius:25px;
+  font-weight:700;font-size:.9rem;text-decoration:none;
+  transition:all .2s;
+}
+.phone-chip:hover{background:rgba(255,255,255,.14);}
+.phone-chip .ph-badge{font-size:.65rem;background:var(--accent);padding:.15rem .4rem;border-radius:10px;font-weight:800;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.85rem 1.8rem;border-radius:10px;
+  font-size:.9rem;font-weight:700;text-decoration:none;
+  cursor:pointer;border:none;font-family:'Nunito',sans-serif;
+  transition:all .25s;letter-spacing:.03em;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;box-shadow:0 6px 25px rgba(0,105,92,.4);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 35px rgba(0,105,92,.55);}
+.btn-orange{background:linear-gradient(135deg,var(--accent),var(--accent-light));color:#fff;box-shadow:0 6px 25px rgba(230,81,0,.4);}
+.btn-orange:hover{transform:translateY(-2px);box-shadow:0 10px 35px rgba(230,81,0,.55);}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35);}
+.btn-outline:hover{background:rgba(255,255,255,.08);}
+.btn-green{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;box-shadow:0 6px 20px rgba(0,105,92,.3);}
+.btn-green:hover{transform:translateY(-2px);}
+/* Hero right side */
+.hero-card{
+  background:rgba(255,255,255,.07);
+  backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:22px;padding:2rem;
+}
+.hero-card-title{
+  font-family:'Playfair Display',serif;
+  font-size:1.2rem;color:#fff;margin-bottom:1.3rem;
+  border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:.8rem;
+  display:flex;align-items:center;gap:.5rem;
+}
+.service-rows{display:flex;flex-direction:column;gap:.6rem;}
+.srow{
+  display:flex;align-items:center;gap:.8rem;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);
+  border-radius:10px;padding:.65rem 1rem;
+  color:rgba(255,255,255,.85);font-size:.85rem;font-weight:600;
+  transition:all .2s;cursor:default;
+}
+.srow:hover{background:rgba(38,166,154,.18);border-color:rgba(38,166,154,.35);}
+.srow-i{
+  width:30px;height:30px;border-radius:8px;
+  background:rgba(38,166,154,.25);
+  display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0;
+}
+.srow-open{
+  margin-left:auto;font-size:.65rem;color:#4caf50;
+  font-weight:800;background:rgba(76,175,80,.15);
+  padding:.15rem .5rem;border-radius:8px;
+}
+.hero-mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1rem;}
+.mstat{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;padding:.8rem;text-align:center;
+}
+.mstat-n{
+  font-family:'Playfair Display',serif;
+  font-size:1.5rem;font-weight:700;color:var(--gold);line-height:1;
+}
+.mstat-l{font-size:.68rem;color:rgba(255,255,255,.5);margin-top:.25rem;}
+
+/* ══ SECTION ══ */
+.section{padding:6rem 0;}
+.container{max-width:1280px;margin:0 auto;padding:0 2rem;}
+.section-head{text-align:center;margin-bottom:4rem;}
+.stag{
+  display:inline-block;font-size:.72rem;text-transform:uppercase;
+  letter-spacing:.15em;color:var(--primary);font-weight:800;
+  background:var(--light);padding:.3rem .9rem;border-radius:20px;
+  margin-bottom:.8rem;border:1px solid rgba(0,105,92,.15);
+}
+.section-head h2{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.9rem,4vw,2.7rem);font-weight:900;
+  color:var(--navy);line-height:1.15;
+}
+.section-head p{color:var(--grey);font-size:.97rem;line-height:1.8;max-width:580px;margin:.8rem auto 0;}
+
+/* ══ SERVICES GRID ══ */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.svc-card{
+  background:#fff;border-radius:18px;padding:1.8rem;
+  border:1.5px solid #e8f0ed;box-shadow:var(--shadow-sm);
+  transition:all .3s;position:relative;overflow:hidden;cursor:default;
+}
+.svc-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--primary),var(--primary-light));
+  transform:scaleX(0);transform-origin:left;transition:.3s;
+}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.svc-card:hover::after{transform:scaleX(1);}
+.svc-img{
+  width:100%;height:140px;border-radius:12px;object-fit:cover;
+  margin-bottom:1.2rem;background:#f0f4f3;
+  display:flex;align-items:center;justify-content:center;font-size:3.5rem;
+  overflow:hidden;
+}
+.svc-img img{width:100%;height:100%;object-fit:cover;}
+.svc-tag{
+  font-size:.7rem;color:var(--primary);font-weight:800;
+  text-transform:uppercase;letter-spacing:.1em;
+  background:var(--light);padding:.2rem .6rem;border-radius:10px;margin-bottom:.6rem;display:inline-block;
+}
+.svc-card h3{
+  font-family:'Playfair Display',serif;
+  font-size:1.15rem;font-weight:700;color:var(--navy);margin-bottom:.5rem;
+}
+.svc-card p{color:var(--grey);font-size:.845rem;line-height:1.7;}
+.svc-24{
+  position:absolute;top:1rem;right:1rem;
+  background:var(--accent);color:#fff;
+  font-size:.65rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;
+}
+
+/* ══ ABOUT ══ */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.about-img-block{position:relative;}
+.about-img-main{
+  border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);
+  height:420px;
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  display:flex;align-items:center;justify-content:center;
+}
+.about-img-main img{width:100%;height:100%;object-fit:cover;}
+.about-float{
+  position:absolute;bottom:-1.5rem;left:-1.5rem;
+  background:#fff;border-radius:15px;padding:1rem 1.4rem;
+  box-shadow:var(--shadow);border:1px solid var(--light);
+  display:flex;align-items:center;gap:.8rem;
+}
+.af-dot{width:10px;height:10px;border-radius:50%;background:#4caf50;flex-shrink:0;animation:blink 2s infinite;}
+.af-text p{font-size:.72rem;color:var(--grey);}
+.af-text strong{color:var(--navy);font-size:.88rem;}
+.about-badge{
+  position:absolute;top:-1rem;right:-1rem;
+  background:linear-gradient(135deg,var(--gold),#f0c040);
+  border-radius:15px;padding:1rem;text-align:center;
+  box-shadow:0 8px 25px rgba(212,168,67,.4);
+}
+.ab-n{font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:var(--navy);line-height:1;}
+.ab-l{font-size:.7rem;color:var(--primary-dark);font-weight:700;}
+.about-text .stag{margin-bottom:1rem;}
+.about-text h2{
+  font-family:'Playfair Display',serif;
+  font-size:2.2rem;font-weight:900;color:var(--navy);line-height:1.2;margin-bottom:1rem;
+}
+.about-text p{color:var(--grey);font-size:.93rem;line-height:1.85;margin-bottom:1rem;}
+.about-checks{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1.5rem 0 2rem;}
+.chk{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:.875rem;color:var(--text);font-weight:600;
+}
+.chk::before{
+  content:'✓';width:22px;height:22px;border-radius:50%;
+  background:var(--light);color:var(--primary);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.75rem;font-weight:900;flex-shrink:0;
+  border:1.5px solid rgba(0,105,92,.2);
+}
+
+/* ══ TEAM ══ */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;}
+.team-card{
+  background:#fff;border-radius:18px;overflow:hidden;
+  border:1.5px solid #e8f0ed;box-shadow:var(--shadow-sm);
+  transition:all .3s;text-align:center;
+}
+.team-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.tc-photo{
+  height:170px;position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e8f5e9,#b2dfdb);
+  display:flex;align-items:center;justify-content:center;font-size:4rem;
+}
+.tc-photo img{width:100%;height:100%;object-fit:cover;}
+.tc-spec{
+  position:absolute;bottom:0;left:0;right:0;
+  background:linear-gradient(to top,rgba(0,77,64,.85),transparent);
+  padding:1.2rem .5rem .5rem;
+  font-size:.7rem;color:rgba(255,255,255,.9);font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+}
+.tc-info{padding:1.1rem 1rem;}
+.tc-info h3{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--navy);}
+.tc-info p{font-size:.78rem;color:var(--grey);margin-top:.35rem;line-height:1.5;}
+
+/* ══ TESTIMONIAL ══ */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.testi-card{
+  background:#fff;border-radius:18px;padding:1.8rem;
+  border:1.5px solid #e8f0ed;box-shadow:var(--shadow-sm);
+  position:relative;
+}
+.testi-card::before{
+  content:'"';position:absolute;top:.5rem;left:1.2rem;
+  font-family:'Playfair Display',serif;font-size:5rem;color:var(--light);
+  line-height:1;font-weight:900;
+}
+.stars{color:#f59e0b;font-size:.9rem;margin-bottom:.8rem;}
+.testi-card p{color:var(--grey);font-size:.875rem;line-height:1.7;position:relative;z-index:1;}
+.testi-author{display:flex;align-items:center;gap:.8rem;margin-top:1.2rem;padding-top:.8rem;border-top:1px solid var(--light);}
+.ta-av{width:38px;height:38px;border-radius:50%;background:var(--light);display:flex;align-items:center;justify-content:center;font-size:1.1rem;}
+.ta-text strong{font-size:.85rem;color:var(--navy);display:block;}
+.ta-text span{font-size:.75rem;color:var(--grey);}
+
+/* ══ APPOINTMENT ══ */
+.appt-wrap{
+  background:linear-gradient(135deg,var(--primary-dark),var(--navy));
+  border-radius:24px;padding:3rem;
+  display:grid;grid-template-columns:1fr 1.7fr;gap:3rem;align-items:start;
+}
+.appt-info h2{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;color:#fff;margin-bottom:.8rem;}
+.appt-info p{color:rgba(255,255,255,.6);font-size:.88rem;line-height:1.8;margin-bottom:1.8rem;}
+.appt-items{display:flex;flex-direction:column;gap:1rem;}
+.ai{display:flex;align-items:flex-start;gap:.8rem;color:rgba(255,255,255,.78);font-size:.85rem;}
+.ai-ico{width:36px;height:36px;border-radius:9px;background:rgba(38,166,154,.3);display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.ai-tx strong{color:#fff;font-size:.88rem;display:block;}
+.appt-form{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:2rem;}
+.form-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:#fff;margin-bottom:1.4rem;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.fg{display:flex;flex-direction:column;gap:.45rem;margin-bottom:1rem;}
+.fg label{color:rgba(255,255,255,.68);font-size:.8rem;font-weight:700;letter-spacing:.04em;}
+.fg input,.fg select,.fg textarea{
+  background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.15);
+  border-radius:10px;padding:.72rem 1rem;color:#fff;
+  font-family:'Nunito',sans-serif;font-size:.88rem;outline:none;transition:all .2s;
+  -webkit-appearance:none;
+}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(255,255,255,.28);}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--primary-light);background:rgba(255,255,255,.12);
+  box-shadow:0 0 0 3px rgba(38,166,154,.2);
+}
+.fg select option{background:var(--navy);}
+.fg textarea{resize:vertical;min-height:80px;}
+.fsub{
+  width:100%;padding:1rem;background:linear-gradient(135deg,var(--accent),var(--accent-light));
+  color:#fff;border:none;border-radius:10px;
+  font-family:'Nunito',sans-serif;font-size:.95rem;font-weight:800;
+  cursor:pointer;transition:all .25s;box-shadow:0 6px 20px rgba(230,81,0,.4);
+}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(230,81,0,.55);}
+.form-ok{display:none;text-align:center;padding:2rem;}
+.form-ok .ok-i{font-size:3.5rem;margin-bottom:1rem;}
+.form-ok h3{color:#fff;font-family:'Playfair Display',serif;font-size:1.4rem;margin-bottom:.5rem;}
+.form-ok p{color:rgba(255,255,255,.6);font-size:.88rem;}
+
+/* ══ NEWS ══ */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.nc{background:#fff;border-radius:18px;overflow:hidden;border:1.5px solid #e8f0ed;box-shadow:var(--shadow-sm);transition:all .3s;}
+.nc:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.nc-img{height:170px;overflow:hidden;background:var(--light);display:flex;align-items:center;justify-content:center;font-size:3.5rem;position:relative;}
+.nc-img img{width:100%;height:100%;object-fit:cover;}
+.nc-date{position:absolute;top:.7rem;left:.7rem;background:var(--primary);color:#fff;font-size:.68rem;font-weight:800;padding:.25rem .6rem;border-radius:8px;}
+.nc-body{padding:1.4rem;}
+.nc-cat{font-size:.7rem;color:var(--primary);font-weight:800;text-transform:uppercase;letter-spacing:.1em;}
+.nc-body h3{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--navy);margin:.4rem 0;}
+.nc-body p{font-size:.82rem;color:var(--grey);line-height:1.6;}
+
+/* ══ CONTACT ══ */
+.contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:3.5rem;}
+.contact-left h2{font-family:'Playfair Display',serif;font-size:2.1rem;font-weight:900;color:var(--navy);margin-bottom:.8rem;}
+.contact-left p{color:var(--grey);font-size:.93rem;line-height:1.8;margin-bottom:2rem;}
+.ci-cards{display:flex;flex-direction:column;gap:1rem;margin-bottom:2rem;}
+.ci-card{
+  display:flex;align-items:flex-start;gap:1rem;
+  background:#fff;border:1.5px solid #e8f0ed;
+  border-radius:14px;padding:1rem 1.2rem;box-shadow:var(--shadow-sm);
+}
+.ci-ico{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--primary-light));display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;flex-shrink:0;}
+.ci-tx p{font-size:.73rem;color:var(--grey);text-transform:uppercase;letter-spacing:.09em;font-weight:700;margin-bottom:.15rem;}
+.ci-tx strong{font-size:.88rem;color:var(--navy);}
+.ci-tx a{color:var(--navy);text-decoration:none;}
+.map-wrap{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1.5px solid #e8f0ed;}
+.map-wrap iframe{width:100%;height:420px;display:block;border:none;}
+.map-info{background:#fff;padding:1rem 1.4rem;border-top:1px solid var(--light);}
+.map-info p{font-size:.83rem;color:var(--grey);}
+
+/* ══ PAGE HERO ══ */
+.ph{
+  background:linear-gradient(135deg,var(--primary-dark),var(--navy));
+  padding:8rem 2rem 4rem;text-align:center;position:relative;overflow:hidden;
+}
+.ph::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 60%,rgba(38,166,154,.15),transparent);}
+.ph h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);font-weight:900;color:#fff;position:relative;margin-bottom:.7rem;}
+.ph p{color:rgba(255,255,255,.6);font-size:1rem;position:relative;}
+.bc{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:.8rem;position:relative;}
+.bc span{font-size:.8rem;color:rgba(255,255,255,.4);cursor:pointer;}
+.bc .bca{color:var(--gold);}
+.bc .sep{color:rgba(255,255,255,.2);}
+
+/* ══ SOCIAL BAR ══ */
+.social-bar{
+  background:var(--primary-dark);padding:.6rem 2rem;
+  display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap;
+}
+.social-bar a{
+  display:flex;align-items:center;gap:.4rem;
+  color:rgba(255,255,255,.75);font-size:.8rem;font-weight:700;text-decoration:none;
+  transition:color .2s;
+}
+.social-bar a:hover{color:#fff;}
+
+/* ══ FOOTER ══ */
+footer{background:var(--navy);color:rgba(255,255,255,.55);padding:4rem 0 2rem;}
+.fg-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem;}
+.fb-brand .logo{margin-bottom:1rem;}
+.fb-brand p{font-size:.83rem;line-height:1.8;max-width:280px;}
+.fb-social{display:flex;gap:.7rem;margin-top:1.2rem;}
+.fb-social a{
+  width:34px;height:34px;border-radius:8px;
+  background:rgba(255,255,255,.08);color:rgba(255,255,255,.7);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.9rem;text-decoration:none;transition:all .2s;
+}
+.fb-social a:hover{background:var(--primary);color:#fff;}
+.fc h4{color:#fff;font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;margin-bottom:1.1rem;}
+.fc ul{list-style:none;display:flex;flex-direction:column;gap:.55rem;}
+.fc ul li{font-size:.83rem;cursor:pointer;transition:color .2s;}
+.fc ul li:hover{color:#fff;}
+.fc ul li a{color:inherit;text-decoration:none;}
+.fbot{border-top:1px solid rgba(255,255,255,.08);padding-top:2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
+.fbot p{font-size:.78rem;}
+.fbot-links{display:flex;gap:1.5rem;}
+.fbot-links span{font-size:.78rem;cursor:pointer;transition:color .2s;}
+.fbot-links span:hover{color:#fff;}
+
+/* ══ TOAST ══ */
+.toast{
+  position:fixed;bottom:2rem;right:2rem;
+  background:var(--primary);color:#fff;
+  padding:1rem 1.5rem;border-radius:12px;
+  box-shadow:0 8px 30px rgba(0,105,92,.4);z-index:9999;
+  transform:translateX(200%);transition:transform .4s;
+  font-size:.88rem;font-weight:700;
+}
+.toast.show{transform:translateX(0);}
+
+/* ══ BG ══ */
+.bg-off{background:var(--off-white);}
+.bg-white{background:#fff;}
+.bg-green{background:linear-gradient(135deg,var(--primary-dark),var(--navy));}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:1024px){
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .hero-content{grid-template-columns:1fr;padding-top:120px;}
+  .hero-right{display:none;}
+  .svc-grid{grid-template-columns:1fr 1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .about-img-block{display:none;}
+  .team-grid{grid-template-columns:1fr 1fr;}
+  .appt-wrap{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr 1fr;}
+  .news-grid{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .fg-grid{grid-template-columns:1fr 1fr;}
+  .frow{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .svc-grid{grid-template-columns:1fr;}
+  .team-grid{grid-template-columns:1fr 1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .fg-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2.4rem;}
+  .section{padding:4rem 0;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="logo" onclick="goto('accueil')">
+      <div class="logo-mark">🏥</div>
+      <div class="logo-words">
+        <div class="l1">EHP Goudjil Santé</div>
+        <div class="l2">Route Aflou · El Bayadh · Algérie</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a onclick="goto('accueil')" class="active" id="n-accueil">Accueil</a></li>
+      <li><a onclick="goto('apropos')" id="n-apropos">À propos</a></li>
+      <li><a onclick="goto('services')" id="n-services">Services</a></li>
+      <li><a onclick="goto('equipe')" id="n-equipe">Équipe</a></li>
+      <li><a onclick="goto('actualites')" id="n-actualites">Actualités</a></li>
+      <li><a onclick="goto('contact')" id="n-contact">Contact</a></li>
+      <li><a onclick="goto('rdv')" id="n-rdv" class="nav-rdv">📅 Rendez-vous</a></li>
+    </ul>
+    <div class="hamburger" id="hbg" onclick="toggleMob()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <a onclick="goto('accueil');closeMob()">🏠 Accueil</a>
+  <a onclick="goto('apropos');closeMob()">ℹ️ À propos</a>
+  <a onclick="goto('services');closeMob()">🩺 Services</a>
+  <a onclick="goto('equipe');closeMob()">👨‍⚕️ Équipe médicale</a>
+  <a onclick="goto('actualites');closeMob()">📰 Actualités</a>
+  <a onclick="goto('contact');closeMob()">📞 Contact</a>
+  <a onclick="goto('rdv');closeMob()" style="background:rgba(230,81,0,.2);color:#ff8f00;">📅 Prendre rendez-vous</a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✅ Votre demande a été reçue avec succès !</div>
+
+<!-- ═══════════════════════ PAGE ACCUEIL ═══════════════════════ -->
+<div class="page active" id="page-accueil">
+
+  <!-- TICKER -->
+  <div class="ticker" style="margin-top:72px;">
+    <div class="ticker-inner">
+      <div class="ticker-item">🚨 URGENCES 24h/7j — Appelez immédiatement :</div>
+      <div class="ticker-item"><a href="tel:0496048050">049 60 48 50</a></div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item"><a href="tel:0796208217">07 96 20 82 17</a></div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">🏥 EHP Goudjil Santé — Route d'Aflou, El Bayadh</div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">📧 santegoudjil@yahoo.fr</div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">⭐ Votre bien-être, notre priorité</div>
+      <div class="ticker-item">·</div>
+      <!-- repeat for seamless loop -->
+      <div class="ticker-item">🚨 URGENCES 24h/7j — Appelez immédiatement :</div>
+      <div class="ticker-item"><a href="tel:0496048050">049 60 48 50</a></div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item"><a href="tel:0796208217">07 96 20 82 17</a></div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">🏥 EHP Goudjil Santé — Route d'Aflou, El Bayadh</div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">📧 santegoudjil@yahoo.fr</div>
+      <div class="ticker-item">·</div>
+      <div class="ticker-item">⭐ Votre bien-être, notre priorité</div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-decor"></div>
+    <div class="hero-content">
+      <div>
+        <div class="hero-badge"><div class="hero-badge-dot"></div> Établissement Hospitalier Privé — El Bayadh</div>
+        <h1>Votre bien-être,<br>notre <span class="hl">priorité</span><br>absolue</h1>
+        <p class="hero-sub">EHP Goudjil Santé vous offre des soins médicaux et chirurgicaux de haute qualité. Notre équipe de spécialistes est disponible <strong style="color:#fff;">24h/24 — 7j/7</strong> pour prendre soin de vous.</p>
+        <div class="hero-phones">
+          <a href="tel:0496048050" class="phone-chip"><span class="ph-badge">URGENCES</span>📞 049 60 48 50</a>
+          <a href="tel:0796208217" class="phone-chip">📱 07 96 20 82 17</a>
+        </div>
+        <div class="hero-btns">
+          <button class="btn btn-orange" onclick="goto('rdv')">📅 Prendre rendez-vous</button>
+          <button class="btn btn-outline" onclick="goto('services')">Nos services →</button>
+        </div>
+      </div>
+      <div class="hero-right hero-card">
+        <div class="hero-card-title">🏥 Nos spécialités — Ouvert 24h/7j</div>
+        <div class="service-rows">
+          <div class="srow"><div class="srow-i">🚨</div>Urgences médicales & chirurgicales<span class="srow-open">24h</span></div>
+          <div class="srow"><div class="srow-i">🩻</div>Imagerie médicale (IRM, Scanner, Radio, Écho)<span class="srow-open">24h</span></div>
+          <div class="srow"><div class="srow-i">💉</div>Hémodialyse<span class="srow-open">24h</span></div>
+          <div class="srow"><div class="srow-i">🤰</div>Maternité & Gynécologie-Obstétrique<span class="srow-open">24h</span></div>
+          <div class="srow"><div class="srow-i">🔪</div>Chirurgie générale & spécialisée<span class="srow-open">24h</span></div>
+          <div class="srow"><div class="srow-i">🔬</div>Laboratoire d'analyses médicales<span class="srow-open">24h</span></div>
+        </div>
+        <div class="hero-mini-stats">
+          <div class="mstat"><div class="mstat-n">24/7</div><div class="mstat-l">Disponibilité</div></div>
+          <div class="mstat"><div class="mstat-n">6+</div><div class="mstat-l">Spécialités</div></div>
+          <div class="mstat"><div class="mstat-n">100%</div><div class="mstat-l">Engagement</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section bg-off">
+    <div class="container">
+      <div class="section-head">
+        <div class="stag">Nos Services</div>
+        <h2>Une prise en charge médicale complète</h2>
+        <p>EHP Goudjil Santé propose une gamme complète de soins hospitaliers modernes, accessibles à toute heure.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-24">H24</div>
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&q=80" alt="Urgences médicales" loading="lazy">
+          </div>
+          <div class="svc-tag">Urgences</div>
+          <h3>Urgences médicales & chirurgicales</h3>
+          <p>Service d'urgences disponible 24h/24 avec une équipe pluridisciplinaire pour toute situation critique.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-24">H24</div>
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400&q=80" alt="Imagerie médicale IRM" loading="lazy">
+          </div>
+          <div class="svc-tag">Imagerie</div>
+          <h3>Imagerie médicale</h3>
+          <p>IRM, Scanner (TDM), Radiographie numérique et Échographie. Plateau technique moderne pour un diagnostic précis.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-24">H24</div>
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="Hémodialyse" loading="lazy">
+          </div>
+          <div class="svc-tag">Hémodialyse</div>
+          <h3>Centre d'Hémodialyse</h3>
+          <p>Unité d'hémodialyse équipée de machines modernes pour la prise en charge des patients insuffisants rénaux.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80" alt="Maternité" loading="lazy">
+          </div>
+          <div class="svc-tag">Maternité</div>
+          <h3>Maternité & Gynécologie</h3>
+          <p>Suivi de grossesse, consultations gynécologiques, accouchement sécurisé et soins néonatals de qualité.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=400&q=80" alt="Chirurgie" loading="lazy">
+          </div>
+          <div class="svc-tag">Chirurgie</div>
+          <h3>Bloc chirurgical</h3>
+          <p>Chirurgie générale et spécialisée dans un bloc opératoire aux normes modernes. Équipe de chirurgiens expérimentés.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img">
+            <img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?w=400&q=80" alt="Laboratoire analyses" loading="lazy">
+          </div>
+          <div class="svc-tag">Laboratoire</div>
+          <h3>Laboratoire d'analyses</h3>
+          <p>Analyses biologiques complètes : hématologie, biochimie, sérologie, bactériologie. Résultats rapides et fiables.</p>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;">
+        <button class="btn btn-green" onclick="goto('services')">Voir tous les services en détail →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT TEASER -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-block">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="EHP Goudjil Santé El Bayadh" loading="lazy">
+          </div>
+          <div class="about-float"><div class="af-dot"></div><div class="af-text"><p>Statut actuel</p><strong>Ouvert 24h/24 — 7j/7</strong></div></div>
+          <div class="about-badge"><div class="ab-n">H24</div><div class="ab-l">Disponible</div></div>
+        </div>
+        <div class="about-text">
+          <div class="stag">À Propos</div>
+          <h2>EHP Goudjil Santé — Au service de votre santé</h2>
+          <p>Implantée sur la Route d'Aflou à El Bayadh, l'EHP Goudjil Santé est un établissement hospitalier privé moderne proposant des soins médicaux et chirurgicaux de qualité à l'ensemble de la région et des wilayas voisines.</p>
+          <p>Notre slogan <em style="color:var(--primary);font-style:normal;font-weight:700;">"Votre bien-être, notre priorité"</em> résume notre engagement quotidien envers chaque patient qui nous fait confiance.</p>
+          <div class="about-checks">
+            <div class="chk">Urgences 24h/24 7j/7</div>
+            <div class="chk">Imagerie IRM & Scanner</div>
+            <div class="chk">Centre d'hémodialyse</div>
+            <div class="chk">Maternité & obstétrique</div>
+            <div class="chk">Bloc chirurgical moderne</div>
+            <div class="chk">Laboratoire accrédité</div>
+          </div>
+          <button class="btn btn-green" onclick="goto('apropos')">En savoir plus →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section bg-off">
+    <div class="container">
+      <div class="section-head">
+        <div class="stag">Témoignages</div>
+        <h2>Ce que disent nos patients</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>Service impeccable, personnel très professionnel et accueillant. Ma prise en charge aux urgences a été rapide et efficace. Je recommande vivement EHP Goudjil Santé.</p>
+          <div class="testi-author"><div class="ta-av">👨</div><div class="ta-text"><strong>Mohamed A.</strong><span>Patient — Urgences</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>J'ai accouché ici et l'équipe de maternité était extraordinaire. Les sages-femmes sont attentionnées et compétentes. Un grand merci à toute l'équipe médicale.</p>
+          <div class="testi-author"><div class="ta-av">👩</div><div class="ta-text"><strong>Fatima K.</strong><span>Patiente — Maternité</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>Le service d'imagerie est ultra-moderne. J'ai eu mon IRM et les résultats ont été prêts très rapidement. Le radiologue a pris le temps de tout m'expliquer en détail.</p>
+          <div class="testi-author"><div class="ta-av">👨</div><div class="ta-text"><strong>Abdelkader M.</strong><span>Patient — Imagerie IRM</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS APERÇU -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head">
+        <div class="stag">Actualités</div>
+        <h2>Nos dernières annonces</h2>
+      </div>
+      <div class="news-grid">
+        <div class="nc">
+          <div class="nc-img"><div class="nc-date">Juin 2025</div><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400&q=80" alt="IRM" loading="lazy"></div>
+          <div class="nc-body"><div class="nc-cat">Imagerie médicale</div><h3>Service d'imagerie médicale disponible H24</h3><p>Notre plateau d'imagerie (IRM, Scanner, Écho, Radio) est disponible 24h/24 pour tous vos besoins diagnostiques.</p></div>
+        </div>
+        <div class="nc">
+          <div class="nc-img"><div class="nc-date">Avr. 2025</div><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80" alt="Maternité" loading="lazy"></div>
+          <div class="nc-body"><div class="nc-cat">Maternité</div><h3>Renforcement de l'unité de maternité</h3><p>Nouveaux équipements néonatals acquis pour une meilleure prise en charge des nouveau-nés et de leurs mamans.</p></div>
+        </div>
+        <div class="nc">
+          <div class="nc-img"><div class="nc-date">Mars 2025</div><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="Hémodialyse" loading="lazy"></div>
+          <div class="nc-body"><div class="nc-cat">Hémodialyse</div><h3>Extension du centre d'hémodialyse</h3><p>Notre centre d'hémodialyse s'agrandit pour accueillir davantage de patients insuffisants rénaux de la région d'El Bayadh.</p></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <button class="btn btn-outline" style="border-color:var(--primary);color:var(--primary);" onclick="goto('actualites')">Toutes les actualités →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section style="background:linear-gradient(135deg,var(--primary-dark),var(--primary));padding:5rem 0;">
+    <div class="container" style="text-align:center;">
+      <div style="font-size:1rem;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.15em;font-weight:800;margin-bottom:.8rem;">EHP Goudjil Santé</div>
+      <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.6rem);color:#fff;margin-bottom:1rem;font-weight:900;">Besoin d'une consultation ou d'une urgence ?</h2>
+      <p style="color:rgba(255,255,255,.7);font-size:1rem;margin-bottom:2rem;max-width:560px;margin-left:auto;margin-right:auto;">Nous sommes disponibles 24h/24 et 7j/7. Prenez rendez-vous en ligne ou contactez-nous directement.</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-orange" onclick="goto('rdv')">📅 Prendre rendez-vous</button>
+        <a href="tel:0496048050" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4);">📞 049 60 48 50</a>
+        <a href="tel:0796208217" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.4);">📱 07 96 20 82 17</a>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-accueil -->
+
+<!-- ═══════════════════════ PAGE À PROPOS ═══════════════════════ -->
+<div class="page" id="page-apropos">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>À Propos — EHP Goudjil Santé</h1>
+    <p>Notre histoire, notre mission, nos valeurs et notre engagement</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">À propos</span></div>
+  </div>
+  <section class="section bg-white">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="stag">Notre Établissement</div>
+          <h2>EHP Goudjil Santé — Un hôpital privé de référence à El Bayadh</h2>
+          <p>L'Établissement Hospitalier Privé Goudjil Santé est un hôpital privé moderne situé sur la <strong>Route d'Aflou à El Bayadh</strong>, wilaya d'El Bayadh, en Algérie. Fondé avec la volonté d'offrir des soins médicaux de qualité à la population de la région, il est devenu une référence incontournable pour les habitants d'El Bayadh et des wilayas environnantes.</p>
+          <p>Sous le slogan <em style="color:var(--primary);font-weight:700;font-style:normal;">"Votre bien-être, notre priorité"</em>, notre établissement s'engage quotidiennement à fournir des soins humains, modernes et accessibles à tous.</p>
+          <p>Nous sommes ouverts <strong>24 heures sur 24, 7 jours sur 7</strong>, y compris les weekends et jours fériés, pour assurer une continuité des soins sans interruption.</p>
+          <div class="about-checks">
+            <div class="chk">Hôpital privé agréé</div>
+            <div class="chk">Équipe pluridisciplinaire</div>
+            <div class="chk">Équipements dernière génération</div>
+            <div class="chk">Disponible 24h/7j</div>
+            <div class="chk">Approche humaine & bienveillante</div>
+            <div class="chk">Soins accessibles</div>
+          </div>
+        </div>
+        <div class="about-img-block">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&q=80" alt="EHP Goudjil Santé" loading="lazy">
+          </div>
+          <div class="about-float"><div class="af-dot"></div><div class="af-text"><p>Statut</p><strong>Ouvert 24h/24</strong></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-off">
+    <div class="container">
+      <div class="section-head"><div class="stag">Nos Valeurs</div><h2>Ce qui nous guide</h2></div>
+      <div class="svc-grid">
+        <div class="svc-card"><div class="svc-img">❤️</div><h3>Humanité</h3><p>Chaque patient est accueilli avec respect, dignité et bienveillance. Nous plaçons l'humain au cœur de chaque acte médical.</p></div>
+        <div class="svc-card"><div class="svc-img">⭐</div><h3>Excellence</h3><p>Nous exigeons la rigueur et le professionnalisme dans chaque soin prodigué, chaque diagnostic établi.</p></div>
+        <div class="svc-card"><div class="svc-img">⚡</div><h3>Réactivité</h3><p>Face à l'urgence médicale, notre équipe est mobilisée en permanence pour une réponse rapide et adaptée.</p></div>
+        <div class="svc-card"><div class="svc-img">🔒</div><h3>Confiance</h3><p>La confidentialité du patient et le respect de l'éthique médicale sont au cœur de notre pratique.</p></div>
+        <div class="svc-card"><div class="svc-img">🔬</div><h3>Innovation</h3><p>Nous investissons dans les technologies médicales les plus modernes pour des soins de pointe.</p></div>
+        <div class="svc-card"><div class="svc-img">🤝</div><h3>Communauté</h3><p>Acteur local de la santé à El Bayadh, nous participons à l'amélioration de la santé publique régionale.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="container" style="max-width:750px;">
+      <div class="section-head"><div class="stag">Informations pratiques</div><h2>Horaires & Accès</h2></div>
+      <div style="background:#fff;border:1.5px solid #e8f0ed;border-radius:18px;padding:2rem;box-shadow:var(--shadow-sm);margin-bottom:1.5rem;">
+        <div style="display:flex;align-items:center;gap:.6rem;background:#e8f5e9;border:1px solid rgba(0,105,92,.2);color:#2e7d32;padding:.6rem 1.1rem;border-radius:10px;font-size:.85rem;font-weight:800;margin-bottom:1.2rem;width:fit-content;">
+          <div style="width:8px;height:8px;border-radius:50%;background:#4caf50;animation:blink 2s infinite;"></div>Actuellement ouvert
+        </div>
+        <h3 style="font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);margin-bottom:.8rem;">🕐 Horaires d'ouverture</h3>
+        <p style="color:var(--grey);font-size:.9rem;line-height:1.9;">L'EHP Goudjil Santé est ouvert <strong style="color:var(--navy);">24 heures sur 24, 7 jours sur 7</strong>, tous les jours de l'année, y compris les jours fériés et les weekends.<br>Le service des urgences ne nécessite aucun rendez-vous.<br>Les consultations spécialisées sont disponibles sur rendez-vous.</p>
+      </div>
+      <div class="ci-card"><div class="ci-ico">📍</div><div class="ci-tx"><p>Adresse</p><strong>Route d'Aflou, El Bayadh, Algérie</strong></div></div>
+      <div class="ci-card" style="margin-top:.8rem;"><div class="ci-ico">📞</div><div class="ci-tx"><p>Téléphone</p><strong><a href="tel:0496048050">049 60 48 50</a> &nbsp;/&nbsp; <a href="tel:0796208217">07 96 20 82 17</a></strong></div></div>
+      <div class="ci-card" style="margin-top:.8rem;"><div class="ci-ico">✉️</div><div class="ci-tx"><p>Email</p><strong><a href="mailto:santegoudjil@yahoo.fr">santegoudjil@yahoo.fr</a></strong></div></div>
+      <div class="ci-card" style="margin-top:.8rem;"><div class="ci-ico">📸</div><div class="ci-tx"><p>Instagram</p><strong><a href="https://instagram.com/goudjil.sante.elbayadh" target="_blank">@goudjil.sante.elbayadh</a></strong></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ PAGE SERVICES ═══════════════════════ -->
+<div class="page" id="page-services">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>Nos Services Médicaux</h1>
+    <p>Des soins spécialisés modernes, disponibles 24h/24 et 7j/7 à El Bayadh</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">Services</span></div>
+  </div>
+  <section class="section bg-white">
+    <div class="container">
+      <!-- URGENCES HIGHLIGHT -->
+      <div style="background:linear-gradient(135deg,#b71c1c,#c62828);border-radius:22px;padding:2.5rem;display:flex;align-items:center;gap:3rem;margin-bottom:4rem;flex-wrap:wrap;">
+        <div style="font-size:4rem;flex-shrink:0;">🚨</div>
+        <div style="flex:1;min-width:250px;">
+          <div style="font-size:.72rem;color:rgba(255,255,255,.8);text-transform:uppercase;letter-spacing:.12em;font-weight:800;margin-bottom:.4rem;">Service prioritaire</div>
+          <h2 style="font-family:'Playfair Display',serif;color:#fff;font-size:1.8rem;font-weight:900;margin-bottom:.5rem;">Urgences médicales & chirurgicales</h2>
+          <p style="color:rgba(255,255,255,.75);font-size:.9rem;line-height:1.7;">Notre service d'urgences est opérationnel <strong style="color:#fff;">24h/24 — 7j/7</strong>. Triage, réanimation, urgences traumatologiques, pédiatriques et obstétricales. Aucune attente pour les cas critiques.</p>
+        </div>
+        <div style="text-align:center;flex-shrink:0;">
+          <a href="tel:0496048050" style="display:block;background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:12px;padding:1rem 1.5rem;text-decoration:none;font-weight:900;font-size:1.2rem;margin-bottom:.5rem;">📞 049 60 48 50</a>
+          <a href="tel:0796208217" style="display:block;background:rgba(255,255,255,.1);color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:.7rem 1.5rem;text-decoration:none;font-weight:700;font-size:.9rem;">📱 07 96 20 82 17</a>
+        </div>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400&q=80" alt="IRM" loading="lazy"></div>
+          <div class="svc-tag">Imagerie médicale</div>
+          <h3>IRM (Imagerie par Résonance Magnétique)</h3>
+          <p>Imagerie haute résolution du cerveau, colonne vertébrale, articulations et organes. Appareil de dernière génération pour un diagnostic précis et rapide.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?w=400&q=80" alt="Scanner" loading="lazy"></div>
+          <div class="svc-tag">Imagerie médicale</div>
+          <h3>Scanner (Tomodensitométrie)</h3>
+          <p>Scanner multicoupes pour l'exploration thoracique, abdominale, cérébrale. Résultats immédiats interprétés par nos radiologues spécialisés.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=400&q=80" alt="Radiographie Echographie" loading="lazy"></div>
+          <div class="svc-tag">Imagerie médicale</div>
+          <h3>Radiographie & Échographie</h3>
+          <p>Radiographies numériques et échographies abdominales, obstétricales, cardiaques et vasculaires réalisées par des médecins expérimentés.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-24">H24</div>
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="Hémodialyse" loading="lazy"></div>
+          <div class="svc-tag">Hémodialyse</div>
+          <h3>Centre d'Hémodialyse</h3>
+          <p>Prise en charge des patients atteints d'insuffisance rénale chronique. Séances d'hémodialyse sur des machines modernes, en toute sécurité.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80" alt="Maternité" loading="lazy"></div>
+          <div class="svc-tag">Maternité</div>
+          <h3>Maternité & Gynécologie-Obstétrique</h3>
+          <p>Suivi de grossesse, consultations prénatales et postnatales, accouchement naturel ou par césarienne, soins néonatals et planification familiale.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&q=80" alt="Chirurgie" loading="lazy"></div>
+          <div class="svc-tag">Chirurgie</div>
+          <h3>Bloc chirurgical</h3>
+          <p>Chirurgie générale, digestive, traumatologique et ambulatoire. Bloc opératoire aux normes internationales avec équipe anesthésiste dédiée.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?w=400&q=80" alt="Laboratoire" loading="lazy"></div>
+          <div class="svc-tag">Laboratoire</div>
+          <h3>Laboratoire d'analyses médicales</h3>
+          <p>Analyses complètes : hématologie, biochimie, bactériologie, sérologie, hormonologie. Résultats fiables disponibles en 24 à 48h.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=400&q=80" alt="Consultations" loading="lazy"></div>
+          <div class="svc-tag">Consultations</div>
+          <h3>Consultations médicales générales</h3>
+          <p>Médecins généralistes disponibles pour tout bilan de santé, suivi de maladies chroniques, renouvellements d'ordonnances et certificats médicaux.</p>
+        </div>
+        <div class="svc-card">
+          <div class="svc-img"><img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=400&q=80" alt="Pharmacie" loading="lazy"></div>
+          <div class="svc-tag">Pharmacie</div>
+          <h3>Pharmacie interne</h3>
+          <p>Pharmacie hospitalière assurant la disponibilité des médicaments et des consommables médicaux pour les patients hospitalisés et ambulatoires.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ PAGE ÉQUIPE ═══════════════════════ -->
+<div class="page" id="page-equipe">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>Notre Équipe Médicale</h1>
+    <p>Des professionnels de santé qualifiés et dévoués à votre service</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">Équipe</span></div>
+  </div>
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-head"><div class="stag">Médecins</div><h2>Notre corps médical spécialisé</h2></div>
+      <div class="team-grid">
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=300&q=80" alt="Directeur médical" loading="lazy"><div class="tc-spec">Médecine Interne</div></div><div class="tc-info"><h3>Dr. Directeur Médical</h3><p>Responsable de la direction médicale et de la coordination des services cliniques.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&q=80" alt="Gynécologue" loading="lazy"><div class="tc-spec">Gynécologie-Obstétrique</div></div><div class="tc-info"><h3>Dr. Chef de Maternité</h3><p>Responsable du service maternité et gynécologie. Suivi des grossesses et accouchements.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&q=80" alt="Chirurgien" loading="lazy"><div class="tc-spec">Chirurgie Générale</div></div><div class="tc-info"><h3>Dr. Chef de Bloc</h3><p>Chirurgien général responsable du bloc opératoire et des interventions chirurgicales.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&q=80" alt="Radiologue" loading="lazy"><div class="tc-spec">Radiologie</div></div><div class="tc-info"><h3>Dr. Chef Imagerie</h3><p>Radiologue spécialisé. Responsable du plateau technique IRM, Scanner et Échographie.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=300&q=80" alt="Anesthésiste" loading="lazy"><div class="tc-spec">Anesthésie-Réanimation</div></div><div class="tc-info"><h3>Dr. Anesthésiste-Réa.</h3><p>Expert en anesthésie et réanimation. Gestion des urgences vitales et soins intensifs.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1618498082410-b4aa22193b38?w=300&q=80" alt="Néphrologue" loading="lazy"><div class="tc-spec">Néphrologie</div></div><div class="tc-info"><h3>Dr. Chef Hémodialyse</h3><p>Néphrologue responsable du centre d'hémodialyse et du suivi des patients rénaux.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=300&q=80" alt="Pédiatre" loading="lazy"><div class="tc-spec">Pédiatrie</div></div><div class="tc-info"><h3>Dr. Pédiatre-Urgentiste</h3><p>Spécialiste des urgences pédiatriques et du suivi de santé des enfants.</p></div></div>
+        <div class="team-card"><div class="tc-photo"><img src="https://images.unsplash.com/photo-1643297654416-05795d62e39c?w=300&q=80" alt="Biologiste" loading="lazy"><div class="tc-spec">Biologie médicale</div></div><div class="tc-info"><h3>Dr. Chef de Laboratoire</h3><p>Biologiste médicale responsable du laboratoire et de la qualité des analyses.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-off">
+    <div class="container">
+      <div class="section-head"><div class="stag">Personnel soignant</div><h2>Notre équipe paramédicale</h2></div>
+      <div class="svc-grid">
+        <div class="svc-card"><div class="svc-img">💉</div><h3>Infirmiers & Infirmières diplômés</h3><p>Équipe infirmière qualifiée assurant les soins quotidiens, traitements et surveillance des patients 24h/24.</p></div>
+        <div class="svc-card"><div class="svc-img">🤱</div><h3>Sages-femmes</h3><p>Équipe de sages-femmes expérimentées pour l'accompagnement des femmes enceintes et la gestion des accouchements.</p></div>
+        <div class="svc-card"><div class="svc-img">🧪</div><h3>Techniciens de laboratoire</h3><p>Techniciens spécialisés en biologie médicale garantissant la fiabilité et la précision des analyses.</p></div>
+        <div class="svc-card"><div class="svc-img">📡</div><h3>Manipulateurs radio</h3><p>Techniciens en imagerie médicale formés aux techniques IRM, scanner, radio et échographie.</p></div>
+        <div class="svc-card"><div class="svc-img">🦽</div><h3>Kinésithérapeutes</h3><p>Rééducation fonctionnelle post-opératoire, traumatologique et respiratoire pour une récupération optimale.</p></div>
+        <div class="svc-card"><div class="svc-img">📋</div><h3>Administration & Accueil</h3><p>Personnel administratif dédié à l'accueil, la gestion des dossiers et la coordination des rendez-vous.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ PAGE RENDEZ-VOUS ═══════════════════════ -->
+<div class="page" id="page-rdv">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>Prendre Rendez-vous</h1>
+    <p>Réservez votre consultation en ligne — Réponse sous 2 heures</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">Rendez-vous</span></div>
+  </div>
+  <section class="section bg-off">
+    <div class="container">
+      <div class="appt-wrap">
+        <div class="appt-info">
+          <h2>Votre santé mérite le meilleur</h2>
+          <p>Remplissez le formulaire ci-contre et notre équipe vous appellera dans les 2 heures pour confirmer votre rendez-vous.</p>
+          <div class="appt-items">
+            <div class="ai"><div class="ai-ico">🚨</div><div class="ai-tx"><strong>Urgences — Sans rendez-vous</strong><span>Présentez-vous directement ou appelez le 049 60 48 50</span></div></div>
+            <div class="ai"><div class="ai-ico">📞</div><div class="ai-tx"><strong>049 60 48 50</strong><span>Ligne principale — 24h/24</span></div></div>
+            <div class="ai"><div class="ai-ico">📱</div><div class="ai-tx"><strong>07 96 20 82 17</strong><span>Ligne secondaire</span></div></div>
+            <div class="ai"><div class="ai-ico">✉️</div><div class="ai-tx"><strong>santegoudjil@yahoo.fr</strong><span>Email professionnel</span></div></div>
+            <div class="ai"><div class="ai-ico">📍</div><div class="ai-tx"><strong>Route d'Aflou, El Bayadh</strong><span>Wilaya d'El Bayadh, Algérie</span></div></div>
+            <div class="ai"><div class="ai-ico">🕐</div><div class="ai-tx"><strong>Ouvert 24h/24 — 7j/7</strong><span>Toute l'année, sans exception</span></div></div>
+          </div>
+        </div>
+        <div id="rdvFormWrap" class="appt-form">
+          <div class="form-title">📝 Formulaire de demande de rendez-vous</div>
+          <div class="frow">
+            <div class="fg"><label>Prénom *</label><input type="text" id="fpr" placeholder="Votre prénom"></div>
+            <div class="fg"><label>Nom *</label><input type="text" id="fno" placeholder="Votre nom de famille"></div>
+          </div>
+          <div class="frow">
+            <div class="fg"><label>Téléphone *</label><input type="tel" id="fte" placeholder="049 XX XX XX"></div>
+            <div class="fg"><label>Âge</label><input type="number" id="fag" placeholder="Votre âge" min="0" max="120"></div>
+          </div>
+          <div class="fg">
+            <label>Service souhaité *</label>
+            <select id="fsv">
+              <option value="">— Choisissez un service —</option>
+              <option>🚨 Urgences médicales</option>
+              <option>🩻 Imagerie médicale (IRM)</option>
+              <option>🩻 Scanner (TDM)</option>
+              <option>🩻 Radiographie</option>
+              <option>🩻 Échographie</option>
+              <option>💉 Hémodialyse</option>
+              <option>🤰 Maternité / Gynécologie</option>
+              <option>🔪 Chirurgie</option>
+              <option>🔬 Laboratoire d'analyses</option>
+              <option>👨‍⚕️ Consultation générale</option>
+              <option>💊 Pharmacie</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="frow">
+            <div class="fg"><label>Date souhaitée</label><input type="date" id="fdt"></div>
+            <div class="fg"><label>Heure préférée</label>
+              <select id="fhr">
+                <option value="">— Choisir —</option>
+                <option>08h00 – 10h00</option>
+                <option>10h00 – 12h00</option>
+                <option>14h00 – 16h00</option>
+                <option>16h00 – 18h00</option>
+                <option>18h00 – 20h00</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg"><label>Motif / Symptômes</label><textarea id="fmg" placeholder="Décrivez brièvement votre motif de consultation..."></textarea></div>
+          <button class="fsub" onclick="sendRdv()">📅 Envoyer la demande de rendez-vous</button>
+        </div>
+        <div class="form-ok" id="rdvOk">
+          <div class="ok-i">✅</div>
+          <h3>Demande envoyée avec succès !</h3>
+          <p>Notre équipe vous contactera dans les <strong style="color:var(--primary-light);">2 heures</strong> pour confirmer votre rendez-vous.<br><br>Pour toute urgence : <strong style="color:var(--gold);">049 60 48 50</strong></p>
+          <button class="btn btn-orange" style="margin-top:1.5rem;" onclick="resetRdv()">Nouvelle demande</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ PAGE ACTUALITÉS ═══════════════════════ -->
+<div class="page" id="page-actualites">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>Actualités & Annonces</h1>
+    <p>Restez informé des dernières nouvelles d'EHP Goudjil Santé</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">Actualités</span></div>
+  </div>
+  <section class="section bg-white">
+    <div class="container">
+      <div class="news-grid">
+        <div class="nc"><div class="nc-img"><div class="nc-date">Juin 2025</div><img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Service H24</div><h3>Imagerie médicale disponible 24h/24</h3><p>Notre service d'imagerie (IRM, Scanner, Écho, Radio) est maintenant disponible 24h/24 et 7j/7. Accès immédiat pour les urgences diagnostiques.</p></div></div>
+        <div class="nc"><div class="nc-img"><div class="nc-date">Avr. 2025</div><img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Maternité</div><h3>Renforcement de la maternité</h3><p>Acquisition de nouveaux équipements néonatals de dernière génération pour une meilleure prise en charge des nouveau-nés et de leurs mères.</p></div></div>
+        <div class="nc"><div class="nc-img"><div class="nc-date">Mars 2025</div><img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Hémodialyse</div><h3>Extension du centre d'hémodialyse</h3><p>Notre centre d'hémodialyse s'agrandit pour mieux répondre aux besoins des patients insuffisants rénaux de la région d'El Bayadh et des wilayas voisines.</p></div></div>
+        <div class="nc"><div class="nc-img"><div class="nc-date">Fév. 2025</div><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Urgences</div><h3>Modernisation du service des urgences</h3><p>Amélioration de l'accueil et de la prise en charge aux urgences : nouveau matériel de réanimation et protocoles actualisés pour des soins encore plus rapides.</p></div></div>
+        <div class="nc"><div class="nc-img"><div class="nc-date">Jan. 2025</div><img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Sensibilisation</div><h3>Journée de dépistage gratuit</h3><p>EHP Goudjil Santé a organisé une journée de dépistage gratuit des maladies cardiovasculaires à destination de la population d'El Bayadh. Plus de 200 personnes dépistées.</p></div></div>
+        <div class="nc"><div class="nc-img"><div class="nc-date">Déc. 2024</div><img src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?w=400&q=80" alt="" loading="lazy"></div><div class="nc-body"><div class="nc-cat">Laboratoire</div><h3>Nouvelles analyses au laboratoire</h3><p>Notre laboratoire s'équipe de nouvelles capacités analytiques : dosages hormonaux avancés, sérologies spécialisées et analyses génétiques disponibles sur place.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <!-- FOLLOW US -->
+  <section style="background:linear-gradient(135deg,var(--primary-dark),var(--navy));padding:3rem 0;">
+    <div class="container" style="text-align:center;">
+      <h2 style="font-family:'Playfair Display',serif;color:#fff;font-size:1.8rem;margin-bottom:.8rem;">📸 Suivez-nous sur Instagram</h2>
+      <p style="color:rgba(255,255,255,.65);margin-bottom:1.5rem;">Restez connectés pour nos dernières actualités, photos et annonces</p>
+      <a href="https://instagram.com/goudjil.sante.elbayadh" target="_blank" class="btn btn-orange">@goudjil.sante.elbayadh →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ PAGE CONTACT ═══════════════════════ -->
+<div class="page" id="page-contact">
+  <div style="height:72px;"></div>
+  <div class="ph">
+    <h1>Contactez-nous</h1>
+    <p>Notre équipe est disponible 24h/24 pour répondre à toutes vos questions</p>
+    <div class="bc"><span onclick="goto('accueil')">Accueil</span><span class="sep">›</span><span class="bca">Contact</span></div>
+  </div>
+  <section class="section bg-white">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <div class="stag">Informations de contact</div>
+          <h2>EHP Goudjil Santé — Toujours disponible</h2>
+          <p>Que ce soit pour une urgence médicale, prendre rendez-vous ou obtenir des informations sur nos services, nous sommes joignables à tout moment.</p>
+          <div class="ci-cards">
+            <div class="ci-card"><div class="ci-ico">📍</div><div class="ci-tx"><p>Adresse</p><strong>Route d'Aflou, El Bayadh, Algérie</strong></div></div>
+            <div class="ci-card"><div class="ci-ico">📞</div><div class="ci-tx"><p>Téléphone principal</p><strong><a href="tel:0496048050">049 60 48 50</a></strong></div></div>
+            <div class="ci-card"><div class="ci-ico">📱</div><div class="ci-tx"><p>Téléphone secondaire</p><strong><a href="tel:0796208217">07 96 20 82 17</a></strong></div></div>
+            <div class="ci-card"><div class="ci-ico">✉️</div><div class="ci-tx"><p>Email</p><strong><a href="mailto:santegoudjil@yahoo.fr">santegoudjil@yahoo.fr</a></strong></div></div>
+            <div class="ci-card"><div class="ci-ico">📸</div><div class="ci-tx"><p>Instagram</p><strong><a href="https://instagram.com/goudjil.sante.elbayadh" target="_blank">@goudjil.sante.elbayadh</a></strong></div></div>
+            <div class="ci-card"><div class="ci-ico">🕐</div><div class="ci-tx"><p>Horaires</p><strong>Ouvert 24h/24 — 7j/7 — Sans exception</strong></div></div>
+          </div>
+          <button class="btn btn-green" onclick="goto('rdv')">📅 Prendre rendez-vous en ligne</button>
+        </div>
+        <div>
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.1!2d1.0050!3d33.6840!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128e72b93e5a0001%3A0x0!2sRoute+Aflou%2C+El+Bayadh%2C+Algeria!5e0!3m2!1sfr!2sdz!4v1700000000000"
+              allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="EHP Goudjil Santé — Route Aflou, El Bayadh">
+            </iframe>
+            <div class="map-info">
+              <p><strong style="color:var(--navy);">📍 EHP Goudjil Santé</strong> — Route d'Aflou, El Bayadh, Wilaya d'El Bayadh, Algérie<br>Accessible depuis le centre-ville et les communes environnantes.</p>
+            </div>
+          </div>
+          <!-- Contact form -->
+          <div style="background:var(--primary-dark);border-radius:18px;padding:2rem;margin-top:1.5rem;">
+            <div class="form-title" style="color:#fff;">✉️ Envoyez-nous un message</div>
+            <div class="frow">
+              <div class="fg"><label>Nom complet</label><input type="text" placeholder="Votre nom"></div>
+              <div class="fg"><label>Téléphone</label><input type="tel" placeholder="0XX XX XX XX"></div>
+            </div>
+            <div class="fg"><label>Sujet</label><input type="text" placeholder="Objet de votre message"></div>
+            <div class="fg"><label>Message</label><textarea placeholder="Votre message..." style="min-height:120px;"></textarea></div>
+            <button class="fsub" onclick="showToast()">📤 Envoyer le message</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══════════════════════ SOCIAL BAR ═══════════════════════ -->
+<div class="social-bar">
+  <a href="https://www.facebook.com/p/Goudjil-Sante-El-Bayadh-100089301789754/" target="_blank">📘 Facebook EHP Goudjil Santé</a>
+  <a href="https://instagram.com/goudjil.sante.elbayadh" target="_blank">📸 Instagram @goudjil.sante.elbayadh</a>
+  <a href="mailto:santegoudjil@yahoo.fr">✉️ santegoudjil@yahoo.fr</a>
+  <a href="tel:0496048050">📞 049 60 48 50</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="fg-grid">
+      <div class="fb-brand">
+        <a class="logo" onclick="goto('accueil')" style="text-decoration:none;">
+          <div class="logo-mark">🏥</div>
+          <div class="logo-words"><div class="l1">EHP Goudjil Santé</div><div class="l2">El Bayadh · Algérie</div></div>
+        </a>
+        <p style="margin-top:1rem;">Votre bien-être, notre priorité. Établissement hospitalier privé à El Bayadh proposant des soins médicaux modernes 24h/24, 7j/7.</p>
+        <div class="fb-social">
+          <a href="https://www.facebook.com/p/Goudjil-Sante-El-Bayadh-100089301789754/" target="_blank" title="Facebook">📘</a>
+          <a href="https://instagram.com/goudjil.sante.elbayadh" target="_blank" title="Instagram">📸</a>
+          <a href="mailto:santegoudjil@yahoo.fr" title="Email">✉️</a>
+          <a href="tel:0496048050" title="Téléphone">📞</a>
+        </div>
+      </div>
+      <div class="fc"><h4>Navigation</h4><ul><li onclick="goto('accueil')">Accueil</li><li onclick="goto('apropos')">À propos</li><li onclick="goto('services')">Services</li><li onclick="goto('equipe')">Équipe</li><li onclick="goto('actualites')">Actualités</li><li onclick="goto('contact')">Contact</li></ul></div>
+      <div class="fc"><h4>Services</h4><ul><li onclick="goto('services')">Urgences H24</li><li onclick="goto('services')">Imagerie médicale</li><li onclick="goto('services')">Hémodialyse</li><li onclick="goto('services')">Maternité</li><li onclick="goto('services')">Chirurgie</li><li onclick="goto('services')">Laboratoire</li></ul></div>
+      <div class="fc"><h4>Contact</h4><ul><li>📍 Route d'Aflou, El Bayadh</li><li><a href="tel:0496048050">📞 049 60 48 50</a></li><li><a href="tel:0796208217">📱 07 96 20 82 17</a></li><li><a href="mailto:santegoudjil@yahoo.fr">✉️ santegoudjil@yahoo.fr</a></li><li style="color:rgba(76,175,80,.85);font-weight:700;">🟢 Ouvert 24h/24 — 7j/7</li></ul></div>
+    </div>
+    <div class="fbot">
+      <p>© 2025 EHP Goudjil Santé — El Bayadh, Algérie — Tous droits réservés</p>
+      <div class="fbot-links"><span>Mentions légales</span><span>Confidentialité</span></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── NAVIGATION ──
+function goto(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const el = document.getElementById('n-' + page);
+  if (el) el.classList.add('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+// ── MOBILE MENU ──
+function toggleMob() { document.getElementById('mobMenu').classList.toggle('open'); }
+function closeMob() { document.getElementById('mobMenu').classList.remove('open'); }
+document.addEventListener('click', e => {
+  const m = document.getElementById('mobMenu'), h = document.getElementById('hbg');
+  if (!m.contains(e.target) && !h.contains(e.target)) m.classList.remove('open');
+});
+
+// ── RENDEZ-VOUS FORM ──
+function sendRdv() {
+  const pr = document.getElementById('fpr').value.trim();
+  const no = document.getElementById('fno').value.trim();
+  const te = document.getElementById('fte').value.trim();
+  const sv = document.getElementById('fsv').value;
+  if (!pr || !no || !te || !sv) { alert('Veuillez remplir tous les champs obligatoires (*).'); return; }
+  document.getElementById('rdvFormWrap').style.display = 'none';
+  document.getElementById('rdvOk').style.display = 'block';
+  showToast();
+}
+function resetRdv() {
+  ['fpr','fno','fte','fag','fmg'].forEach(id => document.getElementById(id).value = '');
+  ['fsv','fdt','fhr'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('rdvFormWrap').style.display = 'block';
+  document.getElementById('rdvOk').style.display = 'none';
+}
+
+// ── TOAST ──
+function showToast() {
+  const t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 4500);
+}
+
+// ── NAV SHADOW ──
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.boxShadow = window.scrollY > 20 ? '0 4px 30px rgba(0,0,0,.35)' : 'none';
+});
+
+// ── DATE MIN ──
+const dt = document.getElementById('fdt');
+if (dt) dt.min = new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>
